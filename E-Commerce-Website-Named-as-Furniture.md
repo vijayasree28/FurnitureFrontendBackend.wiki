@@ -13,8 +13,8 @@
 •	Build high quality Web/enterprise apps by using DevOps platform.
 ##Methodology :
 ###Scrum is an iterative and incremental agile software development framework for managing product development. It defines "a flexible, holistic product development strategy where a development team works as a unit to reach a common goal", challenges assumptions of the "traditional, sequential approach" to product development, and enables teams to self-organize by encouraging physical co-location or close online collaboration of all team members, as well as daily face-to-face communication among all team members and disciplines involved.Coding, Design Thinking, Code Review and Refactoring are the Methodology components of the program. The Program using the Project Based Learning Methodology will focus on building coding skills of the student and prepare for Developer role. The students are expected to spend at least 70% of their time on coding for the project work during the program. 
-Hardware & Software Requirements :
-To complete the given project we will need the following hardware and software requirements
+##Hardware & Software Requirements :
+###To complete the given project we will need the following hardware and software requirements
 ##Hardware Requirements:
 •	Intel Core i3 processer minimum
 •	2 GB RAM minimum (Recommended 4GB)
