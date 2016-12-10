@@ -1,7 +1,7 @@
 ##Introduction :
 ###Electronic commerce or ecommerce is a term for any type of business, or commercial transaction, that involves the transfer of information across the Internet. The project titled EShop.com covers a range of different types of businesses, from consumer based retail sites, through auction or music sites, to business exchanges trading goods and services between corporations. It is currently one of the most important aspects of the Internet to emerge.
 ##Scope :
-###E-Commerce, or the Electronic Commerce is more than just buying and selling products online. It also includes the entire online process of developing, marketing, selling, delivering, servicing and paying for products and services. India has shown tremendous growth in the E-commerce segment. With an internet user base of over 300 million, India has third largest internet population after US & China (see info-graphic below).
+###E-Commerce, or the Electronic Commerce is more than just buying and selling products online. It also includes the entire online process of developing, marketing, selling, delivering, servicing and paying for products and services. India has shown tremendous growth in the E-commerce segment. With an internet user base of over 300 million, India has third largest internet population after US & China.
 
  
 ##Objective :
